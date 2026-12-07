@@ -44,9 +44,9 @@ async function run(): Promise<void> {
 run();
 // Функция run() объявлена с async, поэтому она всегда возвращает Promise.
 // Promise { <pending> }
-first;
-second;
-third;
+// first;
+// second;
+// third;
 
 // Задание 2
 // Асинхронная обработка данных из массива
@@ -93,7 +93,7 @@ function firsT(): Promise<string> {
 }
 
 function seconD(): Promise<object> {
-  return new Promise((reject) => {
+  return new Promise((resolve, reject) => {
     setTimeout(() => {
       reject(new Error('Error'));
     }, 3000);

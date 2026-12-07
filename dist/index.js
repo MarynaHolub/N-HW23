@@ -41,9 +41,9 @@ async function run() {
 run();
 // Функция run() объявлена с async, поэтому она всегда возвращает Promise.
 // Promise { <pending> }
-first;
-second;
-third;
+// first;
+// second;
+// third;
 // Задание 2
 // Асинхронная обработка данных из массива
 // Напишите функцию, которая принимает массив строк.
@@ -83,7 +83,7 @@ function firsT() {
     });
 }
 function seconD() {
-    return new Promise((reject) => {
+    return new Promise((resolve, reject) => {
         setTimeout(() => {
             reject(new Error('Error'));
         }, 3000);
